@@ -1,0 +1,3 @@
+Hello GO!
+Welcome to GO
+New line Added
